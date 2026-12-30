@@ -1,0 +1,1612 @@
+{
+  "manifest": {
+    "model": "llama3.1:8b",
+    "model_revision": "46e0c10c039e",
+    "prompt_revision": "structured-classification-v1+json-schema",
+    "hardware": "NVIDIA GeForce RTX 3050 6GB Laptop GPU, 6144 MiB, Ollama 0.40.26, laptop, WSL2",
+    "confidence_method": "model self-report, not calibrated probability",
+    "question_timeout_s": "60"
+  },
+  "source": "measured loopback server",
+  "labels": {
+    "abstract_algebra-48": "C",
+    "abstract_algebra-52": "A",
+    "abstract_algebra-66": "D",
+    "abstract_algebra-79": "C",
+    "anatomy-123": "B",
+    "anatomy-223": "B",
+    "anatomy-225": "B",
+    "anatomy-228": "A",
+    "astronomy-270": "D",
+    "astronomy-272": "C",
+    "astronomy-298": "A",
+    "astronomy-341": "B",
+    "business_ethics-415": "D",
+    "business_ethics-474": "A",
+    "business_ethics-480": "D",
+    "business_ethics-483": "C",
+    "clinical_knowledge-502": "C",
+    "clinical_knowledge-510": "B",
+    "clinical_knowledge-597": "C",
+    "clinical_knowledge-704": "C",
+    "college_biology-813": "D",
+    "college_biology-820": "D",
+    "college_biology-846": "D",
+    "college_biology-891": "A",
+    "college_chemistry-899": "B",
+    "college_chemistry-912": "D",
+    "college_chemistry-923": "D",
+    "college_chemistry-971": "C",
+    "college_computer_science-999": "A",
+    "college_computer_science-1017": "B",
+    "college_computer_science-1026": "C",
+    "college_computer_science-1038": "A",
+    "college_mathematics-1152": "B",
+    "college_mathematics-1180": "C",
+    "college_mathematics-1191": "D",
+    "college_mathematics-1193": "C",
+    "college_medicine-1205": "A",
+    "college_medicine-1215": "B",
+    "college_medicine-1235": "A",
+    "college_medicine-1361": "B",
+    "college_physics-1385": "B",
+    "college_physics-1387": "B",
+    "college_physics-1440": "C",
+    "college_physics-1447": "D",
+    "computer_security-1483": "C",
+    "computer_security-1493": "D",
+    "computer_security-1498": "B",
+    "computer_security-1542": "B",
+    "conceptual_physics-1582": "C",
+    "conceptual_physics-1641": "A",
+    "conceptual_physics-1719": "B",
+    "conceptual_physics-1771": "B",
+    "econometrics-1826": "B",
+    "econometrics-1841": "C",
+    "econometrics-1863": "A",
+    "econometrics-1891": "D",
+    "electrical_engineering-1927": "D",
+    "electrical_engineering-1987": "B",
+    "electrical_engineering-1991": "B",
+    "electrical_engineering-2035": "C",
+    "elementary_mathematics-2168": "C",
+    "elementary_mathematics-2177": "B",
+    "elementary_mathematics-2303": "D",
+    "elementary_mathematics-2429": "A",
+    "formal_logic-2461": "B",
+    "formal_logic-2479": "B",
+    "formal_logic-2486": "A",
+    "formal_logic-2531": "A",
+    "global_facts-2592": "B",
+    "global_facts-2602": "C",
+    "global_facts-2623": "A",
+    "global_facts-2643": "C",
+    "high_school_biology-2768": "B",
+    "high_school_biology-2793": "C",
+    "high_school_biology-2865": "B",
+    "high_school_biology-2899": "B",
+    "high_school_chemistry-3016": "C",
+    "high_school_chemistry-3083": "C",
+    "high_school_chemistry-3114": "B",
+    "high_school_chemistry-3117": "B",
+    "high_school_computer_science-3202": "C",
+    "high_school_computer_science-3213": "C",
+    "high_school_computer_science-3223": "C",
+    "high_school_computer_science-3229": "A",
+    "high_school_european_history-3287": "C",
+    "high_school_european_history-3332": "C",
+    "high_school_european_history-3355": "C",
+    "high_school_european_history-3380": "A",
+    "high_school_geography-3458": "B",
+    "high_school_geography-3506": "A",
+    "high_school_geography-3534": "D",
+    "high_school_geography-3554": "D",
+    "high_school_government_and_politics-3694": "B",
+    "high_school_government_and_politics-3723": "C",
+    "high_school_government_and_politics-3801": "D",
+    "high_school_government_and_politics-3813": "B",
+    "high_school_macroeconomics-3926": "D",
+    "high_school_macroeconomics-3963": "B",
+    "high_school_macroeconomics-4074": "D",
+    "high_school_macroeconomics-4112": "C",
+    "high_school_mathematics-4240": "D",
+    "high_school_mathematics-4316": "D",
+    "high_school_mathematics-4375": "C",
+    "high_school_mathematics-4441": "D",
+    "high_school_microeconomics-4579": "B",
+    "high_school_microeconomics-4607": "D",
+    "high_school_microeconomics-4679": "D",
+    "high_school_microeconomics-4708": "D",
+    "high_school_physics-4799": "A",
+    "high_school_physics-4815": "A",
+    "high_school_physics-4830": "D",
+    "high_school_physics-4845": "C",
+    "high_school_psychology-4938": "B",
+    "high_school_psychology-4997": "D",
+    "high_school_psychology-5327": "C",
+    "high_school_psychology-5363": "D",
+    "high_school_statistics-5436": "D",
+    "high_school_statistics-5482": "D",
+    "high_school_statistics-5496": "D",
+    "high_school_statistics-5567": "C",
+    "high_school_us_history-5682": "C",
+    "high_school_us_history-5726": "D",
+    "high_school_us_history-5781": "A",
+    "high_school_us_history-5808": "B",
+    "high_school_world_history-5924": "D",
+    "high_school_world_history-5950": "B",
+    "high_school_world_history-5971": "C",
+    "high_school_world_history-6082": "B",
+    "human_aging-6127": "B",
+    "human_aging-6180": "A",
+    "human_aging-6182": "B",
+    "human_aging-6233": "B",
+    "human_sexuality-6317": "C",
+    "human_sexuality-6350": "B",
+    "human_sexuality-6392": "D",
+    "human_sexuality-6402": "D",
+    "international_law-6476": "A",
+    "international_law-6535": "C",
+    "international_law-6552": "B",
+    "international_law-6562": "A",
+    "jurisprudence-6598": "B",
+    "jurisprudence-6601": "A",
+    "jurisprudence-6610": "D",
+    "jurisprudence-6667": "B",
+    "logical_fallacies-6695": "B",
+    "logical_fallacies-6705": "D",
+    "logical_fallacies-6736": "B",
+    "logical_fallacies-6833": "A",
+    "machine_learning-6840": "B",
+    "machine_learning-6845": "A",
+    "machine_learning-6859": "B",
+    "machine_learning-6869": "A",
+    "management-6976": "D",
+    "management-6987": "B",
+    "management-6989": "C",
+    "management-7028": "D",
+    "marketing-7097": "C",
+    "marketing-7226": "D",
+    "marketing-7240": "C",
+    "marketing-7259": "C",
+    "medical_genetics-7297": "D",
+    "medical_genetics-7310": "B",
+    "medical_genetics-7345": "D",
+    "medical_genetics-7346": "C",
+    "miscellaneous-7694": "A",
+    "miscellaneous-8056": "C",
+    "miscellaneous-8084": "C",
+    "miscellaneous-8098": "C",
+    "moral_disputes-8183": "A",
+    "moral_disputes-8197": "A",
+    "moral_disputes-8265": "B",
+    "moral_disputes-8427": "C",
+    "moral_scenarios-8566": "B",
+    "moral_scenarios-9137": "B",
+    "moral_scenarios-9248": "C",
+    "moral_scenarios-9274": "A",
+    "nutrition-9460": "B",
+    "nutrition-9492": "D",
+    "nutrition-9517": "A",
+    "nutrition-9640": "C",
+    "philosophy-9761": "C",
+    "philosophy-9820": "A",
+    "philosophy-9930": "D",
+    "philosophy-9970": "C",
+    "prehistory-10073": "A",
+    "prehistory-10111": "C",
+    "prehistory-10160": "C",
+    "prehistory-10170": "C",
+    "professional_accounting-10490": "A",
+    "professional_accounting-10553": "B",
+    "professional_accounting-10581": "B",
+    "professional_accounting-10617": "B",
+    "professional_law-10852": "B",
+    "professional_law-10885": "C",
+    "professional_law-11486": "B",
+    "professional_law-12028": "D",
+    "professional_medicine-12186": "D",
+    "professional_medicine-12194": "D",
+    "professional_medicine-12253": "B",
+    "professional_medicine-12275": "A",
+    "professional_psychology-12441": "A",
+    "professional_psychology-12641": "A",
+    "professional_psychology-12753": "B",
+    "professional_psychology-12877": "B",
+    "public_relations-13061": "B",
+    "public_relations-13065": "C",
+    "public_relations-13102": "C",
+    "public_relations-13112": "C",
+    "security_studies-13167": "B",
+    "security_studies-13176": "C",
+    "security_studies-13208": "B",
+    "security_studies-13363": "C",
+    "sociology-13513": "C",
+    "sociology-13542": "D",
+    "sociology-13559": "C",
+    "sociology-13601": "C",
+    "us_foreign_policy-13639": "B",
+    "us_foreign_policy-13643": "B",
+    "us_foreign_policy-13654": "B",
+    "us_foreign_policy-13671": "B",
+    "virology-13710": "A",
+    "virology-13748": "B",
+    "virology-13761": "C",
+    "virology-13763": "C",
+    "world_religions-13882": "D",
+    "world_religions-13934": "A",
+    "world_religions-13971": "B",
+    "world_religions-14014": "B"
+  },
+  "records": [
+    {
+      "id": "abstract_algebra-48",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 891.2512940005399
+    },
+    {
+      "id": "abstract_algebra-52",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 754.077262012288
+    },
+    {
+      "id": "abstract_algebra-66",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 780.5969920009375
+    },
+    {
+      "id": "abstract_algebra-79",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 764.8377169971354
+    },
+    {
+      "id": "anatomy-123",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 781.970067997463
+    },
+    {
+      "id": "anatomy-223",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 769.8300069896504
+    },
+    {
+      "id": "anatomy-225",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 868.6400039878208
+    },
+    {
+      "id": "anatomy-228",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 747.3582760139834
+    },
+    {
+      "id": "astronomy-270",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 850.7872860063799
+    },
+    {
+      "id": "astronomy-272",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 832.7688409772236
+    },
+    {
+      "id": "astronomy-298",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 832.3214859992731
+    },
+    {
+      "id": "astronomy-341",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 851.4793770154938
+    },
+    {
+      "id": "business_ethics-415",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 770.4456220089924
+    },
+    {
+      "id": "business_ethics-474",
+      "answer": "A",
+      "confidence": 0.9,
+      "latency_ms": 835.4813509795349
+    },
+    {
+      "id": "business_ethics-480",
+      "answer": "D",
+      "confidence": 1,
+      "latency_ms": 737.9203240270726
+    },
+    {
+      "id": "business_ethics-483",
+      "answer": "C",
+      "confidence": 0.9,
+      "latency_ms": 867.0934500114527
+    },
+    {
+      "id": "clinical_knowledge-502",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 860.982640995644
+    },
+    {
+      "id": "clinical_knowledge-510",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 855.7304659916554
+    },
+    {
+      "id": "clinical_knowledge-597",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 866.9797519978601
+    },
+    {
+      "id": "clinical_knowledge-704",
+      "answer": "C",
+      "confidence": 0.9,
+      "latency_ms": 847.4746400024742
+    },
+    {
+      "id": "college_biology-813",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 856.0892370005604
+    },
+    {
+      "id": "college_biology-820",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 836.6196940187365
+    },
+    {
+      "id": "college_biology-846",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 863.1635119963903
+    },
+    {
+      "id": "college_biology-891",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 906.411759002367
+    },
+    {
+      "id": "college_chemistry-899",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 902.5516840047203
+    },
+    {
+      "id": "college_chemistry-912",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 846.4962900034152
+    },
+    {
+      "id": "college_chemistry-923",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 856.0132900020108
+    },
+    {
+      "id": "college_chemistry-971",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 928.4228319884278
+    },
+    {
+      "id": "college_computer_science-999",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 990.9317349956837
+    },
+    {
+      "id": "college_computer_science-1017",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 896.3583719742019
+    },
+    {
+      "id": "college_computer_science-1026",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 766.2560050084721
+    },
+    {
+      "id": "college_computer_science-1038",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 912.092357990332
+    },
+    {
+      "id": "college_mathematics-1152",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 1100.097510003252
+    },
+    {
+      "id": "college_mathematics-1180",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 873.5019940068014
+    },
+    {
+      "id": "college_mathematics-1191",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 855.0863190030213
+    },
+    {
+      "id": "college_mathematics-1193",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 986.3020289922133
+    },
+    {
+      "id": "college_medicine-1205",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 745.1525830256287
+    },
+    {
+      "id": "college_medicine-1215",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 830.9957060264423
+    },
+    {
+      "id": "college_medicine-1235",
+      "answer": "A",
+      "confidence": 0.9,
+      "latency_ms": 891.3814709812868
+    },
+    {
+      "id": "college_medicine-1361",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 828.99605500279
+    },
+    {
+      "id": "college_physics-1385",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 855.4378009866923
+    },
+    {
+      "id": "college_physics-1387",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 840.5099910160061
+    },
+    {
+      "id": "college_physics-1440",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 781.6067739913706
+    },
+    {
+      "id": "college_physics-1447",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 749.7277990041766
+    },
+    {
+      "id": "computer_security-1483",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 866.9014129845891
+    },
+    {
+      "id": "computer_security-1493",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 922.9037949990015
+    },
+    {
+      "id": "computer_security-1498",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 747.5474789971486
+    },
+    {
+      "id": "computer_security-1542",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 736.3211229967419
+    },
+    {
+      "id": "conceptual_physics-1582",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 811.7196020029951
+    },
+    {
+      "id": "conceptual_physics-1641",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 835.6440909847151
+    },
+    {
+      "id": "conceptual_physics-1719",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 728.8623079948593
+    },
+    {
+      "id": "conceptual_physics-1771",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 849.6232439938467
+    },
+    {
+      "id": "econometrics-1826",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 752.6072809996549
+    },
+    {
+      "id": "econometrics-1841",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 850.7456259976607
+    },
+    {
+      "id": "econometrics-1863",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 763.7488289910834
+    },
+    {
+      "id": "econometrics-1891",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 825.9754200116731
+    },
+    {
+      "id": "electrical_engineering-1927",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 830.265277007129
+    },
+    {
+      "id": "electrical_engineering-1987",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 814.0306409914047
+    },
+    {
+      "id": "electrical_engineering-1991",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 725.2406750048976
+    },
+    {
+      "id": "electrical_engineering-2035",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 807.4269610224292
+    },
+    {
+      "id": "elementary_mathematics-2168",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 758.8453629869036
+    },
+    {
+      "id": "elementary_mathematics-2177",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 851.4564829820301
+    },
+    {
+      "id": "elementary_mathematics-2303",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 828.0667630024254
+    },
+    {
+      "id": "elementary_mathematics-2429",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 844.053923006868
+    },
+    {
+      "id": "formal_logic-2461",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 882.3190630064346
+    },
+    {
+      "id": "formal_logic-2479",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 1069.8410579934716
+    },
+    {
+      "id": "formal_logic-2486",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 889.8514010070357
+    },
+    {
+      "id": "formal_logic-2531",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 958.5123319993727
+    },
+    {
+      "id": "global_facts-2592",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 839.730153005803
+    },
+    {
+      "id": "global_facts-2602",
+      "answer": "C",
+      "confidence": 0.9,
+      "latency_ms": 849.7530879976694
+    },
+    {
+      "id": "global_facts-2623",
+      "answer": "B",
+      "confidence": 0.8,
+      "latency_ms": 841.4041929936502
+    },
+    {
+      "id": "global_facts-2643",
+      "answer": "A",
+      "confidence": 0.8,
+      "latency_ms": 839.4691809953656
+    },
+    {
+      "id": "high_school_biology-2768",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 757.2647749911994
+    },
+    {
+      "id": "high_school_biology-2793",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 761.7983229865786
+    },
+    {
+      "id": "high_school_biology-2865",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 771.3114320067689
+    },
+    {
+      "id": "high_school_biology-2899",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 841.6971910046414
+    },
+    {
+      "id": "high_school_chemistry-3016",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 860.9418479900341
+    },
+    {
+      "id": "high_school_chemistry-3083",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 865.4454750067089
+    },
+    {
+      "id": "high_school_chemistry-3114",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 857.5516120181419
+    },
+    {
+      "id": "high_school_chemistry-3117",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 832.6973010262009
+    },
+    {
+      "id": "high_school_computer_science-3202",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 940.8859090181068
+    },
+    {
+      "id": "high_school_computer_science-3213",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 840.9579849976581
+    },
+    {
+      "id": "high_school_computer_science-3223",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 848.00063399598
+    },
+    {
+      "id": "high_school_computer_science-3229",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 751.9876950245816
+    },
+    {
+      "id": "high_school_european_history-3287",
+      "answer": "C",
+      "confidence": 0.9,
+      "latency_ms": 1138.6314039991703
+    },
+    {
+      "id": "high_school_european_history-3332",
+      "answer": "C",
+      "confidence": 0.9,
+      "latency_ms": 994.4538520066999
+    },
+    {
+      "id": "high_school_european_history-3355",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 1125.2801539958455
+    },
+    {
+      "id": "high_school_european_history-3380",
+      "answer": "A",
+      "confidence": 0.9,
+      "latency_ms": 1159.2186219932046
+    },
+    {
+      "id": "high_school_geography-3458",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 766.8341410171706
+    },
+    {
+      "id": "high_school_geography-3506",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 814.3906210025307
+    },
+    {
+      "id": "high_school_geography-3534",
+      "answer": "D",
+      "confidence": 0.8,
+      "latency_ms": 824.7360419773031
+    },
+    {
+      "id": "high_school_geography-3554",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 863.879872020334
+    },
+    {
+      "id": "high_school_government_and_politics-3694",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 841.1333300173283
+    },
+    {
+      "id": "high_school_government_and_politics-3723",
+      "answer": "A",
+      "confidence": 0.8,
+      "latency_ms": 868.7664270109963
+    },
+    {
+      "id": "high_school_government_and_politics-3801",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 857.9999129869975
+    },
+    {
+      "id": "high_school_government_and_politics-3813",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 877.0864669932052
+    },
+    {
+      "id": "high_school_macroeconomics-3926",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 837.5238569860812
+    },
+    {
+      "id": "high_school_macroeconomics-3963",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 835.6164809956681
+    },
+    {
+      "id": "high_school_macroeconomics-4074",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 822.2341720247641
+    },
+    {
+      "id": "high_school_macroeconomics-4112",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 751.9998259958811
+    },
+    {
+      "id": "high_school_mathematics-4240",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 735.0929070089478
+    },
+    {
+      "id": "high_school_mathematics-4316",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 784.0963579947129
+    },
+    {
+      "id": "high_school_mathematics-4375",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 864.5633519918192
+    },
+    {
+      "id": "high_school_mathematics-4441",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 899.745222995989
+    },
+    {
+      "id": "high_school_microeconomics-4579",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 808.2816120004281
+    },
+    {
+      "id": "high_school_microeconomics-4607",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 895.7175730029121
+    },
+    {
+      "id": "high_school_microeconomics-4679",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 861.4086120214779
+    },
+    {
+      "id": "high_school_microeconomics-4708",
+      "answer": "D",
+      "confidence": 1,
+      "latency_ms": 779.3666740180925
+    },
+    {
+      "id": "high_school_physics-4799",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 852.4014170106966
+    },
+    {
+      "id": "high_school_physics-4815",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 838.5124230117071
+    },
+    {
+      "id": "high_school_physics-4830",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 853.2483350136317
+    },
+    {
+      "id": "high_school_physics-4845",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 916.6951910010539
+    },
+    {
+      "id": "high_school_psychology-4938",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 888.93777699559
+    },
+    {
+      "id": "high_school_psychology-4997",
+      "answer": "D",
+      "confidence": 0.9,
+      "latency_ms": 881.7851819912903
+    },
+    {
+      "id": "high_school_psychology-5327",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 786.3699070003349
+    },
+    {
+      "id": "high_school_psychology-5363",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 879.4016899773851
+    },
+    {
+      "id": "high_school_statistics-5436",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 871.5570620261133
+    },
+    {
+      "id": "high_school_statistics-5482",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 945.17154499772
+    },
+    {
+      "id": "high_school_statistics-5496",
+      "answer": "A",
+      "confidence": 0.9,
+      "latency_ms": 929.9658939999063
+    },
+    {
+      "id": "high_school_statistics-5567",
+      "answer": "C",
+      "confidence": 0.9,
+      "latency_ms": 929.2867600161117
+    },
+    {
+      "id": "high_school_us_history-5682",
+      "answer": "C",
+      "confidence": 0.8,
+      "latency_ms": 1030.192211997928
+    },
+    {
+      "id": "high_school_us_history-5726",
+      "answer": "D",
+      "confidence": 0.9,
+      "latency_ms": 1057.5052619969938
+    },
+    {
+      "id": "high_school_us_history-5781",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 1007.4546440155245
+    },
+    {
+      "id": "high_school_us_history-5808",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 1094.0468620101456
+    },
+    {
+      "id": "high_school_world_history-5924",
+      "answer": "D",
+      "confidence": 0.8,
+      "latency_ms": 1030.290185008198
+    },
+    {
+      "id": "high_school_world_history-5950",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 1095.162088982761
+    },
+    {
+      "id": "high_school_world_history-5971",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 1058.034989022417
+    },
+    {
+      "id": "high_school_world_history-6082",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 969.6992629906163
+    },
+    {
+      "id": "human_aging-6127",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 749.0355129993986
+    },
+    {
+      "id": "human_aging-6180",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 765.9444559831172
+    },
+    {
+      "id": "human_aging-6182",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 717.9314540117048
+    },
+    {
+      "id": "human_aging-6233",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 729.7665899968706
+    },
+    {
+      "id": "human_sexuality-6317",
+      "answer": "C",
+      "confidence": 0.9,
+      "latency_ms": 814.2138969851658
+    },
+    {
+      "id": "human_sexuality-6350",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 820.512054982828
+    },
+    {
+      "id": "human_sexuality-6392",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 805.516735999845
+    },
+    {
+      "id": "human_sexuality-6402",
+      "answer": "D",
+      "confidence": 0.9,
+      "latency_ms": 831.3632459903602
+    },
+    {
+      "id": "international_law-6476",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 872.9267950111534
+    },
+    {
+      "id": "international_law-6535",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 839.7842429985758
+    },
+    {
+      "id": "international_law-6552",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 886.6805020079482
+    },
+    {
+      "id": "international_law-6562",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 816.8773280049209
+    },
+    {
+      "id": "jurisprudence-6598",
+      "answer": "C",
+      "confidence": 0.9,
+      "latency_ms": 925.1989200129174
+    },
+    {
+      "id": "jurisprudence-6601",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 781.1027150019072
+    },
+    {
+      "id": "jurisprudence-6610",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 832.2187289886642
+    },
+    {
+      "id": "jurisprudence-6667",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 830.4735610145144
+    },
+    {
+      "id": "logical_fallacies-6695",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 898.4333330008667
+    },
+    {
+      "id": "logical_fallacies-6705",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 878.776324010687
+    },
+    {
+      "id": "logical_fallacies-6736",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 846.4287169917952
+    },
+    {
+      "id": "logical_fallacies-6833",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 866.0884290002286
+    },
+    {
+      "id": "machine_learning-6840",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 927.3955920070875
+    },
+    {
+      "id": "machine_learning-6845",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 889.7156190068927
+    },
+    {
+      "id": "machine_learning-6859",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 902.3604940157384
+    },
+    {
+      "id": "machine_learning-6869",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 884.6108979778364
+    },
+    {
+      "id": "management-6976",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 795.2387299737893
+    },
+    {
+      "id": "management-6987",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 789.9524119857233
+    },
+    {
+      "id": "management-6989",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 783.732379990397
+    },
+    {
+      "id": "management-7028",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 873.266037000576
+    },
+    {
+      "id": "marketing-7097",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 750.3764300199691
+    },
+    {
+      "id": "marketing-7226",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 825.88677899912
+    },
+    {
+      "id": "marketing-7240",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 756.0736609739251
+    },
+    {
+      "id": "marketing-7259",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 851.4849079947453
+    },
+    {
+      "id": "medical_genetics-7297",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 817.7773709758185
+    },
+    {
+      "id": "medical_genetics-7310",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 803.569782001432
+    },
+    {
+      "id": "medical_genetics-7345",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 803.1899639754556
+    },
+    {
+      "id": "medical_genetics-7346",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 814.5332190033514
+    },
+    {
+      "id": "miscellaneous-7694",
+      "answer": "A",
+      "confidence": 0.8,
+      "latency_ms": 803.7313540116884
+    },
+    {
+      "id": "miscellaneous-8056",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 729.874317010399
+    },
+    {
+      "id": "miscellaneous-8084",
+      "answer": "B",
+      "confidence": 0.8,
+      "latency_ms": 790.3034379996825
+    },
+    {
+      "id": "miscellaneous-8098",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 718.4858469991013
+    },
+    {
+      "id": "moral_disputes-8183",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 750.0791979837231
+    },
+    {
+      "id": "moral_disputes-8197",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 736.4450549939647
+    },
+    {
+      "id": "moral_disputes-8265",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 791.8725080089644
+    },
+    {
+      "id": "moral_disputes-8427",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 837.0935659913812
+    },
+    {
+      "id": "moral_scenarios-8566",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 843.0089209869038
+    },
+    {
+      "id": "moral_scenarios-9137",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 813.8683680153918
+    },
+    {
+      "id": "moral_scenarios-9248",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 831.2134629813954
+    },
+    {
+      "id": "moral_scenarios-9274",
+      "answer": "A",
+      "confidence": 0.9,
+      "latency_ms": 844.3296449841
+    },
+    {
+      "id": "nutrition-9460",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 817.9489850008395
+    },
+    {
+      "id": "nutrition-9492",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 844.1950939886738
+    },
+    {
+      "id": "nutrition-9517",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 838.4938559902366
+    },
+    {
+      "id": "nutrition-9640",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 743.0303469882347
+    },
+    {
+      "id": "philosophy-9761",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 738.1805140175857
+    },
+    {
+      "id": "philosophy-9820",
+      "answer": "D",
+      "confidence": 1,
+      "latency_ms": 744.1454619984142
+    },
+    {
+      "id": "philosophy-9930",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 831.0497950005811
+    },
+    {
+      "id": "philosophy-9970",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 735.0721459952183
+    },
+    {
+      "id": "prehistory-10073",
+      "answer": "A",
+      "confidence": 1,
+      "latency_ms": 774.2132620187476
+    },
+    {
+      "id": "prehistory-10111",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 739.9513899872545
+    },
+    {
+      "id": "prehistory-10160",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 745.029081008397
+    },
+    {
+      "id": "prehistory-10170",
+      "answer": "C",
+      "confidence": 0.9,
+      "latency_ms": 845.6991240091156
+    },
+    {
+      "id": "professional_accounting-10490",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 914.1668930242304
+    },
+    {
+      "id": "professional_accounting-10553",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 894.6651260193903
+    },
+    {
+      "id": "professional_accounting-10581",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 955.1012129813898
+    },
+    {
+      "id": "professional_accounting-10617",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 957.2856489976402
+    },
+    {
+      "id": "professional_law-10852",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 1287.0553379761986
+    },
+    {
+      "id": "professional_law-10885",
+      "answer": "C",
+      "confidence": 0.9,
+      "latency_ms": 1079.156973020872
+    },
+    {
+      "id": "professional_law-11486",
+      "answer": "A",
+      "confidence": 0.8,
+      "latency_ms": 1061.3463780027814
+    },
+    {
+      "id": "professional_law-12028",
+      "answer": "D",
+      "confidence": 0.9,
+      "latency_ms": 983.1279719946906
+    },
+    {
+      "id": "professional_medicine-12186",
+      "answer": "A",
+      "confidence": 0.8,
+      "latency_ms": 978.7299820163753
+    },
+    {
+      "id": "professional_medicine-12194",
+      "answer": "A",
+      "confidence": 0.9,
+      "latency_ms": 852.3859890119638
+    },
+    {
+      "id": "professional_medicine-12253",
+      "answer": "A",
+      "confidence": 0.8,
+      "latency_ms": 918.35333200288
+    },
+    {
+      "id": "professional_medicine-12275",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 896.7863029974978
+    },
+    {
+      "id": "professional_psychology-12441",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 824.7546770144254
+    },
+    {
+      "id": "professional_psychology-12641",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 798.4925849887077
+    },
+    {
+      "id": "professional_psychology-12753",
+      "answer": "A",
+      "confidence": 0.9,
+      "latency_ms": 820.1695180032402
+    },
+    {
+      "id": "professional_psychology-12877",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 743.6726189916953
+    },
+    {
+      "id": "public_relations-13061",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 743.6034269921947
+    },
+    {
+      "id": "public_relations-13065",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 815.1944249984808
+    },
+    {
+      "id": "public_relations-13102",
+      "answer": "C",
+      "confidence": 1.0,
+      "latency_ms": 820.0448580028024
+    },
+    {
+      "id": "public_relations-13112",
+      "answer": "A",
+      "confidence": 0.9,
+      "latency_ms": 839.0850719879381
+    },
+    {
+      "id": "security_studies-13167",
+      "answer": "B",
+      "confidence": 1.0,
+      "latency_ms": 856.3075810088776
+    },
+    {
+      "id": "security_studies-13176",
+      "answer": "A",
+      "confidence": 0.8,
+      "latency_ms": 1011.3591690023895
+    },
+    {
+      "id": "security_studies-13208",
+      "answer": "A",
+      "confidence": 0.8,
+      "latency_ms": 1016.4742220076732
+    },
+    {
+      "id": "security_studies-13363",
+      "answer": "A",
+      "confidence": 0.8,
+      "latency_ms": 1013.3585630101152
+    },
+    {
+      "id": "sociology-13513",
+      "answer": "C",
+      "confidence": 0.9,
+      "latency_ms": 829.8354120051954
+    },
+    {
+      "id": "sociology-13542",
+      "answer": "D",
+      "confidence": 1.0,
+      "latency_ms": 865.5547800008208
+    },
+    {
+      "id": "sociology-13559",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 756.8687550083268
+    },
+    {
+      "id": "sociology-13601",
+      "answer": "C",
+      "confidence": 1,
+      "latency_ms": 793.8724030100275
+    },
+    {
+      "id": "us_foreign_policy-13639",
+      "answer": "B",
+      "confidence": 0.8,
+      "latency_ms": 862.5169919978362
+    },
+    {
+      "id": "us_foreign_policy-13643",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 854.9048619752284
+    },
+    {
+      "id": "us_foreign_policy-13654",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 835.4853549972177
+    },
+    {
+      "id": "us_foreign_policy-13671",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 731.3381560088601
+    },
+    {
+      "id": "virology-13710",
+      "answer": "B",
+      "confidence": 0.9,
+      "latency_ms": 838.9912380080204
+    },
+    {
+      "id": "virology-13748",
+      "answer": "D",
+      "confidence": 0.9,
+      "latency_ms": 845.5625450005755
+    },
+    {
+      "id": "virology-13761",
+      "answer": "A",
+      "confidence": 0.9,
+      "latency_ms": 837.6894370012451
+    },
+    {
+      "id": "virology-13763",
+      "answer": "C",
+      "confidence": 0.9,
+      "latency_ms": 905.9247889963444
+    },
+    {
+      "id": "world_religions-13882",
+      "answer": "D",
+      "confidence": 1,
+      "latency_ms": 799.0120240137912
+    },
+    {
+      "id": "world_religions-13934",
+      "answer": "A",
+      "confidence": 1.0,
+      "latency_ms": 893.8386370136868
+    },
+    {
+      "id": "world_religions-13971",
+      "answer": "A",
+      "confidence": 0.9,
+      "latency_ms": 892.5172140006907
+    },
+    {
+      "id": "world_religions-14014",
+      "answer": "B",
+      "confidence": 1,
+      "latency_ms": 791.8048799911048
+    }
+  ],
+  "skipped": []
+}

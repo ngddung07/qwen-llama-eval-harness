@@ -1,0 +1,38 @@
+<!doctype html><meta charset="utf-8"><title>Local evaluation</title><h1>Evaluation evidence</h1><table><tr><th>Bin</th><th>Count</th><th>Confidence</th><th>Accuracy</th></tr><tr><td>0</td><td>1</td><td>0.0</td><td>0.0</td></tr><tr><td>4</td><td>23</td><td>1.0</td><td>0.739</td></tr></table><pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;manifest&quot;: {
+    &quot;model&quot;: &quot;qwen2.5:3b&quot;,
+    &quot;model_revision&quot;: &quot;357c53fb659c&quot;,
+    &quot;prompt_revision&quot;: &quot;structured-classification-v1+json-schema&quot;,
+    &quot;hardware&quot;: &quot;NVIDIA RTX 3050 6GB Laptop GPU, Ollama 0.40.26, WSL2&quot;,
+    &quot;confidence_method&quot;: &quot;model self-report, not calibrated probability&quot;,
+    &quot;dataset_sha256&quot;: &quot;646ce5dd5b2c796c13e41753ef362cddaa6b9a5bb99bdf39954627ebab5fba9d&quot;
+  },
+  &quot;correct&quot;: 17,
+  &quot;total&quot;: 24,
+  &quot;accuracy&quot;: 0.7083333333333334,
+  &quot;coverage&quot;: 1.0,
+  &quot;calibration&quot;: {
+    &quot;ece&quot;: 0.24999999999999992,
+    &quot;bins&quot;: [
+      {
+        &quot;count&quot;: 1,
+        &quot;confidence&quot;: 0.0,
+        &quot;accuracy&quot;: 0.0,
+        &quot;bin&quot;: 0,
+        &quot;gap&quot;: 0.0
+      },
+      {
+        &quot;count&quot;: 23,
+        &quot;confidence&quot;: 1.0,
+        &quot;accuracy&quot;: 0.7391304347826088,
+        &quot;bin&quot;: 4,
+        &quot;gap&quot;: 0.26086956521739124
+      }
+    ]
+  },
+  &quot;p50_ms&quot;: 243.31688600068446,
+  &quot;p95_ms&quot;: 255.7140930002788,
+  &quot;measured_predictions&quot;: 24,
+  &quot;source&quot;: &quot;measured loopback server&quot;
+}</pre>

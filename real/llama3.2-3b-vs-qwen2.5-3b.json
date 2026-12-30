@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "manifest": {
+    "model": "llama3.2:3b",
+    "model_revision": "a80c4f17acd5",
+    "prompt_revision": "structured-classification-v1+json-schema",
+    "hardware": "NVIDIA RTX 3050 6GB Laptop GPU, Ollama 0.40.26, WSL2",
+    "confidence_method": "model self-report, not calibrated probability",
+    "dataset_sha256": "646ce5dd5b2c796c13e41753ef362cddaa6b9a5bb99bdf39954627ebab5fba9d"
+  },
+  "correct": 18,
+  "total": 24,
+  "accuracy": 0.75,
+  "coverage": 1.0,
+  "calibration": {
+    "ece": 0.18125000000000002,
+    "bins": [
+      {
+        "count": 1,
+        "confidence": 0.0,
+        "accuracy": 0.0,
+        "bin": 0,
+        "gap": 0.0
+      },
+      {
+        "count": 23,
+        "confidence": 0.9717391304347825,
+        "accuracy": 0.7826086956521738,
+        "bin": 4,
+        "gap": 0.18913043478260871
+      }
+    ]
+  },
+  "p50_ms": 228.80819698912092,
+  "p95_ms": 255.95247599994764,
+  "measured_predictions": 24,
+  "source": "measured loopback server",
+  "comparison": {
+    "accuracy_delta": 0.04166666666666663,
+    "coverage_delta": 0.0,
+    "ece_delta": -0.0687499999999999,
+    "p95_delta_ms": 0.23838299966882914
+  }
+}

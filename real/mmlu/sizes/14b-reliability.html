@@ -1,0 +1,38 @@
+<!doctype html><meta charset="utf-8"><title>Local evaluation</title><h1>Evaluation evidence</h1><table><tr><th>Bin</th><th>Count</th><th>Confidence</th><th>Accuracy</th></tr><tr><td>4</td><td>228</td><td>0.981</td><td>0.754</td></tr></table><pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;manifest&quot;: {
+    &quot;model&quot;: &quot;qwen2.5:14b&quot;,
+    &quot;model_revision&quot;: &quot;7cdf5a0187d5&quot;,
+    &quot;prompt_revision&quot;: &quot;structured-classification-v1+json-schema&quot;,
+    &quot;hardware&quot;: &quot;NVIDIA GeForce RTX 3050 6GB Laptop GPU, 6144 MiB, Ollama 0.40.26, laptop, WSL2&quot;,
+    &quot;confidence_method&quot;: &quot;model self-report, not calibrated probability&quot;,
+    &quot;question_timeout_s&quot;: &quot;60&quot;,
+    &quot;dataset_sha256&quot;: &quot;0fac11d7c09101959308d255c884af69f963689b43057ded0e7a898cd28356b8&quot;
+  },
+  &quot;correct&quot;: 172,
+  &quot;total&quot;: 228,
+  &quot;accuracy&quot;: 0.7543859649122807,
+  &quot;coverage&quot;: 1.0,
+  &quot;calibration&quot;: {
+    &quot;ece&quot;: 0.22631578947368447,
+    &quot;bins&quot;: [
+      {
+        &quot;count&quot;: 228,
+        &quot;confidence&quot;: 0.9807017543859653,
+        &quot;accuracy&quot;: 0.7543859649122808,
+        &quot;bin&quot;: 4,
+        &quot;gap&quot;: 0.22631578947368447
+      }
+    ]
+  },
+  &quot;p50_ms&quot;: 1941.3493660103995,
+  &quot;p95_ms&quot;: 2701.281569999992,
+  &quot;measured_predictions&quot;: 228,
+  &quot;source&quot;: &quot;measured loopback server&quot;,
+  &quot;comparison&quot;: {
+    &quot;accuracy_delta&quot;: 0.14912280701754388,
+    &quot;coverage_delta&quot;: 0.0,
+    &quot;ece_delta&quot;: -0.1664473684210529,
+    &quot;p95_delta_ms&quot;: 2386.781933993916
+  }
+}</pre>

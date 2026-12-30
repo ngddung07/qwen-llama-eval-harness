@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28T15:20:10.252294+00:00",
+  "projects": [
+    {
+      "id": "local-model-eval-harness",
+      "title": "Local Model Evaluation Harness",
+      "mode": "learner",
+      "optionalIncluded": false,
+      "manifestHash": "2bc80968f775de3da96dd3c583cb15ea8ff6fe67c44f73193d47ad010159c034",
+      "selectedStages": [
+        "01-validate-predictions",
+        "02-measure-accuracy",
+        "03-measure-calibration",
+        "04-publish-scorecard"
+      ],
+      "stages": [
+        {
+          "id": "01-validate-predictions",
+          "number": 1,
+          "language": "python",
+          "status": "pass",
+          "tests": 5,
+          "skippedTests": 0,
+          "durationMs": 47,
+          "reason": "",
+          "runners": [
+            {
+              "language": "python",
+              "status": "pass",
+              "tests": 5,
+              "skippedTests": 0,
+              "reason": "",
+              "durationMs": 47
+            }
+          ]
+        },
+        {
+          "id": "02-measure-accuracy",
+          "number": 2,
+          "language": "python",
+          "status": "pass",
+          "tests": 5,
+          "skippedTests": 0,
+          "durationMs": 40,
+          "reason": "",
+          "runners": [
+            {
+              "language": "python",
+              "status": "pass",
+              "tests": 5,
+              "skippedTests": 0,
+              "reason": "",
+              "durationMs": 40
+            }
+          ]
+        },
+        {
+          "id": "03-measure-calibration",
+          "number": 3,
+          "language": "python",
+          "status": "pass",
+          "tests": 5,
+          "skippedTests": 0,
+          "durationMs": 37,
+          "reason": "",
+          "runners": [
+            {
+              "language": "python",
+              "status": "pass",
+              "tests": 5,
+              "skippedTests": 0,
+              "reason": "",
+              "durationMs": 37
+            }
+          ]
+        },
+        {
+          "id": "04-publish-scorecard",
+          "number": 4,
+          "language": "python",
+          "status": "pass",
+          "tests": 10,
+          "skippedTests": 0,
+          "durationMs": 96,
+          "reason": "",
+          "runners": [
+            {
+              "language": "python",
+              "status": "pass",
+              "tests": 10,
+              "skippedTests": 0,
+              "reason": "",
+              "durationMs": 96
+            }
+          ]
+        }
+      ],
+      "allStagesPassed": true,
+      "certificateEligible": true
+    }
+  ],
+  "certificateEligible": true
+}

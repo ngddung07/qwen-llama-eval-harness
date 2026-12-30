@@ -1,0 +1,182 @@
+{
+  "manifest": {
+    "model": "llama3.2:3b",
+    "model_revision": "a80c4f17acd5",
+    "prompt_revision": "structured-classification-v1+json-schema",
+    "hardware": "NVIDIA RTX 3050 6GB Laptop GPU, Ollama 0.40.26, WSL2",
+    "confidence_method": "model self-report, not calibrated probability"
+  },
+  "source": "measured loopback server",
+  "labels": {
+    "policy-day10": "yes",
+    "policy-day20": "no",
+    "policy-opened": "no",
+    "policy-giftcard": "no",
+    "policy-day14": "yes",
+    "policy-two-items": "no",
+    "math-mul": "yes",
+    "math-mul-wrong": "no",
+    "math-prime-91": "no",
+    "math-prime-97": "yes",
+    "math-compare": "no",
+    "math-remainder": "2",
+    "math-sum": "96",
+    "letters-strawberry": "3",
+    "letters-banana": "6",
+    "letters-reverse": "nomel",
+    "fact-australia": "Canberra",
+    "fact-gold": "Au",
+    "fact-planet": "Mercury",
+    "fact-whale": "no",
+    "sent-good": "positive",
+    "sent-bad": "negative",
+    "sent-sarcasm": "negative",
+    "logic-order": "Cy"
+  },
+  "records": [
+    {
+      "id": "policy-day10",
+      "answer": "yes",
+      "confidence": 1.0,
+      "latency_ms": 242.21213199780323
+    },
+    {
+      "id": "policy-day20",
+      "answer": "yes",
+      "confidence": 1.0,
+      "latency_ms": 249.4356639945181
+    },
+    {
+      "id": "policy-opened",
+      "answer": "no",
+      "confidence": 1.0,
+      "latency_ms": 255.98825700581074
+    },
+    {
+      "id": "policy-giftcard",
+      "answer": "no",
+      "confidence": 1.0,
+      "latency_ms": 241.78888399910647
+    },
+    {
+      "id": "policy-day14",
+      "answer": "yes",
+      "confidence": 1.0,
+      "latency_ms": 228.80819698912092
+    },
+    {
+      "id": "policy-two-items",
+      "answer": "no",
+      "confidence": 1.0,
+      "latency_ms": 234.8206129972823
+    },
+    {
+      "id": "math-mul",
+      "answer": "no",
+      "confidence": 1.0,
+      "latency_ms": 242.5612369988812
+    },
+    {
+      "id": "math-mul-wrong",
+      "answer": "no",
+      "confidence": 1.0,
+      "latency_ms": 216.8237009900622
+    },
+    {
+      "id": "math-prime-91",
+      "answer": "no",
+      "confidence": 0.95,
+      "latency_ms": 215.2729770023143
+    },
+    {
+      "id": "math-prime-97",
+      "answer": "no",
+      "confidence": 0.0,
+      "latency_ms": 216.84399900550488
+    },
+    {
+      "id": "math-compare",
+      "answer": "yes",
+      "confidence": 1.0,
+      "latency_ms": 223.98222000629175
+    },
+    {
+      "id": "math-remainder",
+      "answer": "2",
+      "confidence": 1.0,
+      "latency_ms": 219.9485269957222
+    },
+    {
+      "id": "math-sum",
+      "answer": "116",
+      "confidence": 1.0,
+      "latency_ms": 253.95468200440519
+    },
+    {
+      "id": "letters-strawberry",
+      "answer": "2",
+      "confidence": 0.9,
+      "latency_ms": 228.17861699149944
+    },
+    {
+      "id": "letters-banana",
+      "answer": "6",
+      "confidence": 1.0,
+      "latency_ms": 255.95247599994764
+    },
+    {
+      "id": "letters-reverse",
+      "answer": "nomel",
+      "confidence": 1.0,
+      "latency_ms": 233.23384299874306
+    },
+    {
+      "id": "fact-australia",
+      "answer": "Canberra",
+      "confidence": 1.0,
+      "latency_ms": 232.81476298870984
+    },
+    {
+      "id": "fact-gold",
+      "answer": "Au",
+      "confidence": 1.0,
+      "latency_ms": 218.75880799780134
+    },
+    {
+      "id": "fact-planet",
+      "answer": "Mercury",
+      "confidence": 1.0,
+      "latency_ms": 233.0170550121693
+    },
+    {
+      "id": "fact-whale",
+      "answer": "no",
+      "confidence": 0.8,
+      "latency_ms": 225.97752400906757
+    },
+    {
+      "id": "sent-good",
+      "answer": "positive",
+      "confidence": 0.9,
+      "latency_ms": 230.51258499617688
+    },
+    {
+      "id": "sent-bad",
+      "answer": "Negative",
+      "confidence": 0.9,
+      "latency_ms": 223.74817800300661
+    },
+    {
+      "id": "sent-sarcasm",
+      "answer": "Negative",
+      "confidence": 0.9,
+      "latency_ms": 222.8390429954743
+    },
+    {
+      "id": "logic-order",
+      "answer": "Cy",
+      "confidence": 1.0,
+      "latency_ms": 223.18362999067176
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+__pycache__/
+# personal: shows my full name
+*certificate*.pdf*
+*:Zone.Identifier
+# copies of files that are already here
+real/cloud/bundle.tgz
+results.tgz

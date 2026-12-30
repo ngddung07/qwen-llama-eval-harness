@@ -1,0 +1,38 @@
+<!doctype html><meta charset="utf-8"><title>Local evaluation</title><h1>Evaluation evidence</h1><table><tr><th>Bin</th><th>Count</th><th>Confidence</th><th>Accuracy</th></tr><tr><td>3</td><td>1</td><td>0.6</td><td>1.0</td></tr><tr><td>4</td><td>2</td><td>0.85</td><td>0.5</td></tr></table><pre>{
+  &quot;schema_version&quot;: 1,
+  &quot;manifest&quot;: {
+    &quot;model&quot;: &quot;fixture-classifier&quot;,
+    &quot;model_revision&quot;: &quot;1&quot;,
+    &quot;prompt_revision&quot;: &quot;p1&quot;,
+    &quot;hardware&quot;: &quot;offline fixture&quot;,
+    &quot;confidence_method&quot;: &quot;authored teaching values&quot;,
+    &quot;dataset_sha256&quot;: &quot;18c311870ef7d3534fbaccfbabfc2954aa7bc0236caa519aecb4fbdc073e832e&quot;
+  },
+  &quot;correct&quot;: 2,
+  &quot;total&quot;: 3,
+  &quot;accuracy&quot;: 0.6666666666666666,
+  &quot;coverage&quot;: 1.0,
+  &quot;calibration&quot;: {
+    &quot;ece&quot;: 0.3666666666666667,
+    &quot;bins&quot;: [
+      {
+        &quot;count&quot;: 1,
+        &quot;confidence&quot;: 0.6,
+        &quot;accuracy&quot;: 1.0,
+        &quot;bin&quot;: 3,
+        &quot;gap&quot;: 0.4
+      },
+      {
+        &quot;count&quot;: 2,
+        &quot;confidence&quot;: 0.8500000000000001,
+        &quot;accuracy&quot;: 0.5,
+        &quot;bin&quot;: 4,
+        &quot;gap&quot;: 0.3500000000000001
+      }
+    ]
+  },
+  &quot;p50_ms&quot;: 150,
+  &quot;p95_ms&quot;: 200,
+  &quot;measured_predictions&quot;: 3,
+  &quot;source&quot;: &quot;authored offline recording, synthetic latency&quot;
+}</pre>
